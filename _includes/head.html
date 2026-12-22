@@ -112,6 +112,18 @@
   </script>
 
   {% if page.url == '/' %}
+  <!-- Site name for Google Search: https://developers.google.com/search/docs/appearance/site-names -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "{{ site.url }}/#website",
+    "name": "{{ site.title }}",
+    "alternateName": ["K. Zaremski", "konstantin.zarem.ski"],
+    "url": "{{ site.url }}/",
+    "publisher": { "@id": "{{ site.url }}/#person" }
+  }
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",

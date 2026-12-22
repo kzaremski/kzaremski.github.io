@@ -3,6 +3,9 @@ layout: default
 title: Konstantin Zaremski
 description: Konstantin Zaremski is a software developer specializing in AI/ML and legal technology, based in Littleton, Colorado. Currently building intelligent systems at Tschetter Sulzer Muccio.
 last_modified_at: 2026-05-05
+# jekyll-seo-tag would otherwise emit its own WebSite block here; head.html provides the canonical one.
+seo:
+  type: WebPage
 ---
 
 # Konstantin Zaremski
